@@ -60,3 +60,27 @@ nav a:hover{
 .hero a:hover {
     background-color: darkred;
 }
+.veturat {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+.vetura {
+    background-color: #f5f5f7;
+    border-radius: 20px;
+    padding: 25px;
+    width: 40%;
+    text-align: center;
+    transition: 0.3s;
+}
+.vetura img {
+    width: 100%;
+    max-width: 350px;
+    height: 200px;
+    object-fit: contain;
+}
+.vetura:hover {
+    transform: translateY(-5px);
+}
