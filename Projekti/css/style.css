@@ -1,15 +1,16 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
+    background-color: #f5f5f7;
 }
 header { 
-    background-color: #111111;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 40px;
+    background-color: #ffffff;
+color: #1d1d1f;
+padding: 15px 40px;
+border-bottom: 1px solid #e5e5e5;
+display: flex;
+justify-content: space-between;
+align-items: center;
 }
 nav {
     display: flex;
@@ -17,9 +18,9 @@ nav {
 }
 
 nav a {
-    color: white;
-    text-decoration: none;
-}
+   color: #1d1d1f;
+font-size: 14px;
+text-decoration: none;}
 .hero {
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
     url("../images/image.jpeg");
@@ -34,11 +35,11 @@ nav a {
 }
 
 .hero a{
-    background-color: red;
+    background-color: #0071e3;
     color: white;
     padding: 15px 30px;
     text-decoration: none;
-    border-radius: 5px;
+    border-radius: 30px;
 }
 .hero h2{
     font-size: 45px;
@@ -54,11 +55,11 @@ footer {
     padding: 20px;
 }
 nav a:hover{
-    color: red;
+    color: #0071e3;
 
 }
 .hero a:hover {
-    background-color: darkred;
+   background-color: #005bb5;
 }
 .veturat {
     display: flex;
@@ -66,9 +67,10 @@ nav a:hover{
     justify-content: center;
     gap: 25px;
     padding: 40px;
+    align-items: flex-start;
 }
 .vetura {
-    background-color: #f5f5f7;
+    background-color: #ffffff;
     border-radius: 20px;
     padding: 25px;
     width: 40%;
@@ -83,4 +85,30 @@ nav a:hover{
 }
 .vetura:hover {
     transform: translateY(-5px);
+}
+main > h2 {
+    text-align: center;
+    font-size: 42px;
+    color: #1d1d1f;
+    margin-top: 40px;
+}
+.vetura summary {
+    background-color: #0071e3;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    list-style: none;
+    display: inline-block;
+}
+.vetura summary:hover {
+    background-color: #005bb5;
+}
+.veturat {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    align-items: flex-start;
 }
