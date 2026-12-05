@@ -164,3 +164,72 @@ main > h2 {
 .formulari button:hover {
     background-color: #005bb5;
 }
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+    padding: 30px;
+}
+
+.login h2 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.login p {
+    text-align: center;
+    color: #86868b;
+}
+
+.login a {
+    color: #0071e3;
+    text-decoration: none;
+}
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 400px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .veturat {
+        padding: 20px;
+    }
+
+    .vetura {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .kontakti {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .informata,
+    .formulari {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    main > h2 {
+        font-size: 30px;
+    }
+}
