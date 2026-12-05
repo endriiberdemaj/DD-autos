@@ -253,10 +253,12 @@ main > h2 {
 }
 
 .slider img {
-    width: 100%;
-    max-width: 650px;
-    height: 300px;
+    width: 500px;
+    max-width: 100%;
+    height: 250px;
     object-fit: contain;
+    display: block;
+    margin: 20px auto;
 }
 
 .slider-buttons {
@@ -279,4 +281,247 @@ main > h2 {
 .slider a {
     color: #0071e3;
     text-decoration: none;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    color: #1d1d1f;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: -1px;
+}
+
+nav a {
+    transition: 0.3s;
+}
+
+.vetura h3 {
+    font-size: 23px;
+}
+
+.vetura p {
+    color: #555555;
+}
+
+.vetura:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.formulari {
+    max-width: 100%;
+}
+
+.formulari input:focus,
+.formulari textarea:focus {
+    outline: none;
+    border-color: #0071e3;
+}
+
+.login {
+    min-height: 0;
+}
+
+footer {
+    background-color: #f5f5f7;
+    color: #86868b;
+    border-top: 1px solid #d2d2d7;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 400px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .veturat {
+        padding: 15px;
+    }
+
+    .vetura {
+        width: 100%;
+    }
+
+    .kontakti {
+        flex-direction: column;
+        padding: 20px;
+        align-items: center;
+    }
+
+    .informata,
+    .formulari {
+        width: 100%;
+    }
+
+    .slider {
+        margin: 10px;
+        padding: 25px 15px;
+    }
+
+    .slider img {
+        height: 200px;
+    }
+
+    .slider h2,
+    main > h2 {
+        font-size: 28px;
+    }
+}
+.filtrat {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.filtrat input,
+.filtrat select {
+    padding: 15px 20px;
+    border: 1px solid #d2d2d7;
+    border-radius: 12px;
+    background-color: white;
+    font-size: 16px;
+    width: 280px;
+    max-width: 100%;
+}
+.veturat {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+    gap: 24px;
+}
+
+.vetura {
+    width: calc(50% - 12px);
+    padding: 25px;
+    border-radius: 24px;
+    background-color: white;
+    text-align: left;
+    border: 1px solid #e8e8ed;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.vetura img {
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+.vetura h3 {
+    font-size: 26px;
+    letter-spacing: -0.8px;
+    margin: 12px 0;
+}
+
+.vetura p {
+    font-size: 15px;
+    color: #86868b;
+    margin: 8px 0;
+}
+
+.vetura:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.vetura details {
+    margin-top: 20px;
+}
+
+.vetura summary {
+    padding: 12px 25px;
+    font-weight: 500;
+}
+
+.filtrat {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 25px;
+}
+
+.filtrat input,
+.filtrat select {
+    flex: 1;
+    min-width: 0;
+    height: 50px;
+    border-radius: 12px;
+}
+
+main > h2 {
+    font-size: 48px;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .vetura {
+        width: 100%;
+    }
+
+    .veturat {
+        padding: 15px;
+    }
+
+    .filtrat {
+        flex-direction: column;
+    }
+
+    .filtrat input,
+    .filtrat select {
+        width: 100%;
+        flex: auto;
+    }
+
+    main > h2 {
+        font-size: 32px;
+    }
+}
+.nentitulli {
+    text-align: center;
+    color: #86868b;
+    font-size: 19px;
+    margin-bottom: 25px;
 }

@@ -5,56 +5,82 @@ if (password && togglePassword) {
     togglePassword.addEventListener("click", function () {
         if (password.type === "password") {
             password.type = "text";
-            togglePassword.textContent = "Fshih fjalëkalimin";
+            togglePassword.textContent = "Fshih fjalekalimin";
         } else {
             password.type = "password";
-            togglePassword.textContent = "Shfaq fjalëkalimin";
+            togglePassword.textContent = "Shfaq fjalekalimin";
         }
     });
 }
-document.querySelectorAll(".formulari").forEach(function(form) {
-    form.addEventListener("submit", function(event) {
+
+
+document.querySelectorAll(".formulari").forEach(function (form) {
+    form.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        const password = document.getElementById("password");
-        const confirmPassword = document.getElementById("confirmPassword");
+        const pass = form.querySelector("#password");
+        const confirmPass = form.querySelector("#confirmPassword");
 
-        if (password && confirmPassword) {
-            if (password.value !== confirmPassword.value) {
+        if (pass && confirmPass) {
+            if (pass.value !== confirmPass.value) {
                 alert("Fjalekalimet nuk perputhen!");
                 return;
             }
         }
 
-        alert("Formulari eshte plotesuar me sukses!");
+        alert("Formulari eshte plotesuar me sukses! Ky eshte demonstrim.");
     });
 });
+
+
 const slides = [
     "images/GOLF8.PNG",
     "images/TAIGO.png",
-    "images/tiguan.png"
+    "images/tiguan.png",
+    "images/troc.png"
 ];
 
 let currentSlide = 0;
 
-function nextSlide() {
-    currentSlide++;
+function updateSlide() {
+    const image = document.getElementById("sliderImage");
 
-    if (currentSlide >= slides.length) {
-        currentSlide = 0;
+    if (image) {
+        image.src = slides[currentSlide];
     }
+}
 
-    document.getElementById("sliderImage").src =
-        slides[currentSlide];
+function nextSlide() {
+    currentSlide = (currentSlide + 1) % slides.length;
+    updateSlide();
 }
 
 function prevSlide() {
-    currentSlide--;
+    currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+    updateSlide();
+}
+const kerkimi = document.getElementById("kerkimi");
+const karburanti = document.getElementById("karburanti");
 
-    if (currentSlide < 0) {
-        currentSlide = slides.length - 1;
-    }
+function filtroVeturat() {
+    const emri = kerkimi.value.toLowerCase();
+    const lloji = karburanti.value;
 
-    document.getElementById("sliderImage").src =
-        slides[currentSlide];
+    document.querySelectorAll(".vetura").forEach(function(vetura) {
+        const teksti = vetura.textContent
+            .toLowerCase()
+            .replaceAll("ë", "e");
+
+        if (teksti.includes(emri.replaceAll("ë", "e")) &&
+            teksti.includes(lloji)) {
+            vetura.style.display = "";
+        } else {
+            vetura.style.display = "none";
+        }
+    });
+}
+
+if (kerkimi && karburanti) {
+    kerkimi.addEventListener("input", filtroVeturat);
+    karburanti.addEventListener("change", filtroVeturat);
 }
