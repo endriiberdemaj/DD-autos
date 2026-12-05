@@ -233,3 +233,44 @@ main > h2 {
         font-size: 30px;
     }
 }
+.slider {
+    text-align: center;
+    background-color: white;
+    padding: 40px 20px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+.slider h2 {
+    font-size: 36px;
+    color: #1d1d1f;
+}
+
+.slider img {
+    width: 100%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: contain;
+}
+
+.slider-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+.slider button {
+    background-color: #0071e3;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+}
+
+.slider a {
+    color: #0071e3;
+    text-decoration: none;
+}
